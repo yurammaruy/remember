@@ -1,0 +1,9 @@
+{
+  "Author": "yurammaruy",
+  "Name": "Remember",
+  "Punchline": "Seu personagem pensa alto e lembra você do que está esquecendo.",
+  "Description": "Balões de pensamento sobre a cabeça do personagem, com o som da voz dele no /huh e o emote /think. Avisa sobre equipamento danificado, esquadrão, ajudantes, submarinos e muito mais, além de lembretes próprios com calendário e repetição semanal. Use /remember.",
+  "Tags": [ "lembrete", "reminder", "timer", "calendar" ],
+  "RepoUrl": "https://github.com/yurammaruy/Remember",
+  "IconUrl": "https://raw.githubusercontent.com/yurammaruy/Remember/main/images/icon.png"
+}

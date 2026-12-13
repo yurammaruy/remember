@@ -52,9 +52,6 @@ Na aba **Agenda** ficam os seus lembretes: **Calendário** (data e hora) e **Di�
 - Calendário e diários valem para todos os personagens; o som escolhido é de cada um.
 - Idiomas: português do Brasil (padrão), 日本語, English, Deutsch, Français.
 
-## Atualizar o mod
-
-Depois de mudar o código, aumente `<Version>` em `src/Remember/Remember.csproj`, faça **Commit** e **Push** no GitHub Desktop. O GitHub compila sozinho (aba **Actions**). Quando terminar, clique em **Pull origin** no GitHub Desktop.
 
 ## Aviso
 

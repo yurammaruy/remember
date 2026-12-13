@@ -1,61 +1,106 @@
-![Remember](images/social-preview.jpg)
+![Remember: you forgot something. Again.](images/social-preview.jpg)
 
 # Remember
 
-Mod (plugin do Dalamud) para FINAL FANTASY XIV: seu personagem "pensa" num balão sobre a cabeça e lembra você do que está esquecendo, com o som da voz dele no `/huh` e o emote `/think`.
+**English** · [Português (Brasil)](README.pt-BR.md)
 
-## Instalar no jogo
+**Your gear is wearing out. Your retainers are done. Your squadron is waiting. Did you notice?**
 
-1. Digite `/xlsettings` e abra a aba **Experimental**.
-2. Em **Custom Plugin Repositories**, cole o link abaixo, clique no **+**, marque **Enabled** e salve:
+Remember is a Dalamud plugin for FINAL FANTASY XIV. Your character thinks out loud: a thought balloon appears above their head, they perform `/think`, and you hear their own `/huh` voice.
+
+## Why you want it
+
+- **Catch what the game doesn't shout about:** damaged gear, finished ventures, full spiritbond and more.
+- **It sounds like your character,** because it uses their own voice.
+- **It doesn't nag.** Each alert shows once when you log in, then only when it happens again.
+- **It stays out of your fights.** Nothing appears during combat, cutscenes or loading screens.
+
+## Install
+
+1. In game, type `/xlsettings` and open the **Experimental** tab.
+2. Under **Custom Plugin Repositories**, paste the link below, click **+**, tick **Enabled** and save:
    ```
    https://raw.githubusercontent.com/yurammaruy/Remember/main/repo.json
    ```
-3. Digite `/xlplugins`, procure **Remember** e instale.
+3. Type `/xlplugins`, search for **Remember** and install it.
 
-## Comandos
+## Commands
 
-- `/remember` abre a janela.
-- `/remembertest` mostra um lembrete falso e aleatório, só para testar.
-
-## A voz do pensamento
-
-1. Abra `/remember` e vá na aba **Voz**.
-2. Fique parado, em pé, longe de outros jogadores, e clique em **Usar voz**.
-3. Seu personagem faz o `/huh`. Pronto: nos lembretes ele faz o `/think` com esse som.
-
-- Se você não clicar, o mod faz isso sozinho no primeiro lembrete.
-- O som toca só no seu computador: os outros jogadores veem o emote, mas não ouvem esse som repetido.
-- Depois de usar Fantasia (nova raça, gênero ou voz), ele aprende de novo.
-- Se não funcionar, abra **Se não funcionar** na mesma aba.
-
-## O que ele avisa
-
-Cada aviso aparece **uma vez quando você entra no jogo** e só volta quando o evento acontecer de novo (por exemplo, depois de consertar e o equipamento estragar outra vez, ou quando uma nova missão do esquadrão terminar). Na aba **Avisos** você pode reescrever cada frase.
-
-| Aviso | Observação |
+| Command | What it does |
 |---|---|
-| Equipamento danificado | A partir de 70% de dano (ajustável) |
-| Missão e treinamento do Adventurer Squadron | |
-| Tarefas dos ajudantes (retainers) | Abra o sino uma vez para o mod conhecer os horários |
-| Submarinos e aeronaves | Entre na oficina da companhia uma vez |
-| Vínculo espiritual 100% | |
-| Inventário quase cheio | 5 espaços livres ou menos |
-| Permissões de leve perto do limite | 97 ou mais |
-| Mapa do tesouro disponível | Vem desativado |
-| Wondrous Tails completo | |
+| `/remember` | Opens the window |
+| `/remembertest` | Shows a random fake reminder, to check that everything works |
 
-Na aba **Agenda** ficam os seus lembretes: **Calendário** (data e hora) e **Diários** (dias da semana e horários). O idioma é trocado na aba **Idioma**.
+## Set up the voice
 
-- Os balões nunca aparecem em combate, cutscenes ou telas de carregamento; eles esperam.
-- Lembretes só aparecem com o jogo aberto. Um lembrete do calendário perdido aparece no próximo login; um diário, só se você entrar em até 60 minutos.
-- Calendário e diários valem para todos os personagens; o som escolhido é de cada um.
-- Idiomas: português do Brasil (padrão), 日本語, English, Deutsch, Français.
+1. Open `/remember` and go to the **Voice** tab.
+2. Stand still, away from other players, and click **Use voice**.
+3. Your character performs `/huh`. From then on, reminders perform `/think` with that sound.
 
-## Atualizar o mod
+- If you skip this, the plugin does it by itself on the first reminder.
+- The sound plays only on your computer. Other players see the emote but don't hear the sound Remember plays.
+- After a Fantasia (new race, gender or voice), it learns the voice again.
 
-Depois de mudar o código, aumente `<Version>` em `src/Remember/Remember.csproj`, faça **Commit** e **Push** no GitHub Desktop. O GitHub compila sozinho (aba **Actions**). Quando terminar, clique em **Pull origin** no GitHub Desktop.
+## Alerts
 
-## Aviso
+| Alert | Details |
+|---|---|
+| Damaged gear | From 70% damage (adjustable) |
+| Adventurer Squadron mission | When the mission is over |
+| Adventurer Squadron training | When the training is over |
+| Retainer ventures | Open the summoning bell once so the plugin learns the times |
+| Submarines and airships | Enter the Free Company workshop once |
+| Spiritbond 100% | Equipped gear |
+| Inventory almost full | 5 free slots or fewer |
+| Levequest allowances | 97 or more |
+| Treasure map available | Off by default |
+| Wondrous Tails complete | 9 stickers |
 
-Ferramentas de terceiros não são permitidas pelos termos de uso da Square Enix. Use por sua conta e risco. Os emotes `/think` e `/huh` são executados automaticamente e são visíveis para outros jogadores; dá para desligar nas configurações.
+In the **Alerts** tab you can turn each one on or off and **rewrite its line** in your character's words. `{0}` is replaced by retainer or vessel names. **Reset** brings back the original text.
+
+## Agenda: your own reminders
+
+- **Calendar:** pick a day and a time and write the reminder. It shows once.
+- **Daily:** pick the weekdays and one or more times, such as `09:00, 18:30`.
+
+Reminders appear only while the game is running. A missed calendar reminder shows at your next login. A missed daily reminder shows only if you log in within 60 minutes.
+
+## Settings
+
+Turn the plugin on or off, disable the `/think` emote, and adjust the balloon's duration, size and position.
+
+## Languages
+
+Português (Brasil) is the default. Also 日本語, English, Deutsch and Français, chosen in the **Language** tab. Each language keeps its own rewritten lines.
+
+## Good to know
+
+- Calendar and daily reminders are shared by all your characters. The voice is saved per character.
+- Emotes are skipped while you're mounted, flying, swimming, crafting, gathering or busy.
+
+## Troubleshooting
+
+| Problem | Try this |
+|---|---|
+| No sound | **Voice** tab → **Use voice**. Check the volume there and in the game. |
+| The voice is not detected | Open **If it does not work**, click **Capture**, do `/huh` and pick the sound. |
+| The balloon is in the wrong place | **Settings** → horizontal and vertical offset |
+| A retainer or submarine alert never shows | Open the bell or visit the workshop once |
+| Something else | Type `/xllog` and [open an issue](https://github.com/yurammaruy/Remember/issues) with the error |
+
+## Project layout
+
+| Path | Contents |
+|---|---|
+| `src/Remember/Plugin.cs` | Queue, timing and commands |
+| `src/Remember/Core.cs` | Calendar, daily and repeat rules |
+| `src/Remember/Game/` | Game detection, voice and emotes |
+| `src/Remember/UI/` | Balloon and window |
+| `src/Remember/Loc.cs` | All texts in five languages |
+| `dist/latest.zip`, `repo.json` | What Dalamud installs |
+
+## Disclaimer
+
+Third-party tools are against Square Enix's Terms of Service. Use at your own risk. The `/think` and `/huh` emotes are performed automatically and are visible to other players.
+
+This is an unofficial fan project, not affiliated with or endorsed by Square Enix. FINAL FANTASY is a registered trademark of Square Enix Holdings Co., Ltd.

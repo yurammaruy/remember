@@ -35,6 +35,7 @@ public sealed class Plugin : IDalamudPlugin
     private DateTime scanFrom;
     private ulong character;
     private string lastTest = "";
+    private DateTime waterLast = DateTime.UtcNow;
 
     public Plugin(IDalamudPluginInterface pluginInterface)
     {
@@ -101,6 +102,7 @@ public sealed class Plugin : IDalamudPlugin
             queue.Clear();
             showing = null;
             triedLearning = false;
+            waterLast = utc; // the first sip reminder comes one interval after login
             Voice.Reset();
             scanFrom = utc.AddSeconds(15); // let the game finish loading inventory and timers
         }
@@ -129,6 +131,14 @@ public sealed class Plugin : IDalamudPlugin
                     : tracker.Event(alert.Key, alert.Active, alert.Cleared);
                 if (say) Enqueue(alert.Key, alert.Text);
                 else if (alert.Active.Count == 0) queue.RemoveAll(q => q.Key == alert.Key); // solved while waiting
+            }
+
+            var utc = DateTime.UtcNow;
+            if (!Config.Water) waterLast = utc;
+            else if (utc - waterLast >= TimeSpan.FromMinutes(Config.WaterMinutes))
+            {
+                waterLast = utc;
+                Enqueue("water", Loc.Thought("water", Config.CustomTexts));
             }
 
             foreach (var r in Scheduler.DueCalendar(Config.Calendar, now))

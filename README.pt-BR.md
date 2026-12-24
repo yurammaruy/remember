@@ -55,8 +55,9 @@ Remember é um plugin do Dalamud para FINAL FANTASY XIV. Seu personagem pensa al
 | Permissões de leve | 97 ou mais |
 | Mapa do tesouro disponível | Vem desativado |
 | Wondrous Tails completo | 9 adesivos |
+| Beber água | A cada 90 minutos de jogo por padrão; você escolhe o intervalo (de 5 a 600 minutos) |
 
-Na aba **Avisos** você liga ou desliga cada um e **reescreve a frase** do seu jeito. `{0}` é trocado pelos nomes dos ajudantes ou embarcações. **Restaurar** volta ao texto original.
+Na aba **Avisos** você liga ou desliga cada um e **reescreve a frase** do seu jeito. O lembrete de água aparece pela primeira vez um intervalo depois de você entrar no jogo e então se repete nesse intervalo. `{0}` é trocado pelos nomes dos ajudantes ou embarcações. **Restaurar** volta ao texto original.
 
 ## Agenda: seus próprios lembretes
 

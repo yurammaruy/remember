@@ -25,7 +25,11 @@ public static class Loc
         ["map"] = new[] { "Já posso procurar um novo mapa do tesouro.", "また宝の地図を探しに行けるな。", "I can look for a new treasure map now.", "Ich kann wieder nach einer Schatzkarte suchen.", "Je peux de nouveau chercher une carte au trésor." },
         ["bingo"] = new[] { "Completei meu Wondrous Tails. Preciso entregar.", "クロの空想帳が埋まった。届けに行こう。", "My Wondrous Tails is complete. I should turn it in.", "Mein Wondrous-Tails-Heft ist voll. Ich sollte es abgeben.", "Mon carnet de Khloé est complet. Je devrais aller le rendre." },
 
+        ["water"] = new[] { "Preciso beber um pouco de água.", "水を飲まないと。", "I should drink some water.", "Ich sollte etwas Wasser trinken.", "Je devrais boire un peu d'eau." },
+
         // Window
+        ["aWater"] = new[] { "Lembrete de beber água", "水分補給のリマインダー", "Drink water reminder", "Erinnerung zum Wassertrinken", "Rappel de boire de l'eau" },
+        ["waterEvery"] = new[] { "a cada (minutos de jogo)", "間隔（プレイ時間・分）", "every (minutes of play)", "alle (Spielminuten)", "toutes les (minutes de jeu)" },
         ["tabAgenda"] = new[] { "Agenda", "予定", "Agenda", "Planer", "Agenda" },
         ["tabLanguage"] = new[] { "Idioma", "言語", "Language", "Sprache", "Langue" },
         ["tabCalendar"] = new[] { "Calendário", "カレンダー", "Calendar", "Kalender", "Calendrier" },
@@ -84,7 +88,7 @@ public static class Loc
     };
 
     public static readonly string[] ThoughtKeys =
-        { "gear", "squadMission", "squadTraining", "retainer", "voyage", "spiritbond", "inventory", "leves", "map", "bingo" };
+        { "gear", "squadMission", "squadTraining", "retainer", "voyage", "spiritbond", "inventory", "leves", "map", "bingo", "water" };
 
     /// <summary>The player's own text for an alert, or the default one.</summary>
     public static string Thought(string key, IReadOnlyDictionary<string, string> custom, string names = "")

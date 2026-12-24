@@ -36,6 +36,8 @@ public class Configuration : IPluginConfiguration
     public bool Leves { get; set; } = true;
     public bool TreasureMap { get; set; }
     public bool WondrousTails { get; set; } = true;
+    public bool Water { get; set; } = true;
+    public int WaterMinutes { get; set; } = 90;
     /// <summary>The player's own lines, keyed by language and alert.</summary>
     public Dictionary<string, string> CustomTexts { get; set; } = new();
 

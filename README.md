@@ -55,8 +55,9 @@ Remember is a Dalamud plugin for FINAL FANTASY XIV. Your character thinks out lo
 | Levequest allowances | 97 or more |
 | Treasure map available | Off by default |
 | Wondrous Tails complete | 9 stickers |
+| Drink water | Every 90 minutes of play by default; you choose the interval (5 to 600 minutes) |
 
-In the **Alerts** tab you can turn each one on or off and **rewrite its line** in your character's words. `{0}` is replaced by retainer or vessel names. **Reset** brings back the original text.
+In the **Alerts** tab you can turn each one on or off and **rewrite its line** in your character's words. The water reminder first shows one interval after you log in, then repeats at that interval. `{0}` is replaced by retainer or vessel names. **Reset** brings back the original text.
 
 ## Agenda: your own reminders
 

@@ -86,6 +86,17 @@ internal sealed class MainWindow : Window
         Line("map");
         if (Check("aBingo", Config.WondrousTails, out v)) { Config.WondrousTails = v; Config.Save(); }
         Line("bingo");
+
+        if (Check("aWater", Config.Water, out v)) { Config.Water = v; Config.Save(); }
+        var minutes = Config.WaterMinutes;
+        ImGui.SetNextItemWidth(120);
+        if (ImGui.InputInt($"{Loc.T("waterEvery")}##waterMin", ref minutes))
+        {
+            Config.WaterMinutes = Math.Clamp(minutes, 5, 600);
+            Config.Save();
+        }
+
+        Line("water");
     }
 
     // The editable line of one alert.
